@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Download — WinNewsWire</title>
+  <meta name="description" content="Download WinNewsWire, the free and open-source RSS reader for Windows 10 and 11. Get the latest release and installation instructions." />
+  <meta name="theme-color" content="#0e7d9e" />
+  <link rel="icon" href="assets/favicon.ico" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="assets/wnw.png" alt="WinNewsWire logo" />
+        <b>Win<span>NewsWire</span></b>
+      </a>
+      <nav class="nav" id="primary-nav">
+        <a href="index.html">Home</a>
+        <a href="download.html">Download</a>
+        <a href="help.html">Help</a>
+        <a href="https://github.com/jcqtech/WinNewsWire" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-primary" href="#get">Get for Windows</a>
+      </nav>
+      <button class="icon-btn theme-toggle" data-theme-toggle aria-label="Toggle dark mode">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" data-nav-toggle aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Download hero -->
+  <section class="dl-hero" id="get">
+    <div class="container">
+      <span class="eyebrow">Download</span>
+      <h1>Get WinNewsWire</h1>
+      <p class="lede" style="margin:0 auto 36px;max-width:48ch">Free and open source. Runs natively on Windows 10 and 11 — no subscription, no account, no catch.</p>
+
+      <div class="dl-card reveal">
+        <img src="assets/wnw.png" alt="WinNewsWire app icon" />
+        <h3 style="margin-bottom:4px">WinNewsWire for Windows</h3>
+        <div class="ver">Version 1.0 · x64 / ARM64 · ~24 MB</div>
+        <a class="btn btn-primary btn-lg" href="https://github.com/jcqtech/WinNewsWire/releases/latest" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>
+          Download installer (.msix)
+        </a>
+        <p class="dl-sub">Or install from the <a href="#store">Microsoft Store</a> · Build from <a href="https://github.com/jcqtech/WinNewsWire" target="_blank" rel="noopener">source</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- System requirements -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Before you install</span>
+        <h2>System requirements</h2>
+      </div>
+      <div class="req-grid" style="max-width:760px;margin:0 auto">
+        <article class="card reveal">
+          <div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M8 20h8M12 17v3"/></svg></div>
+          <h3>Minimum</h3>
+          <dl>
+            <dt>OS</dt><dd>Windows 10 (1809+)</dd>
+            <dt>Arch</dt><dd>x64 or ARM64</dd>
+            <dt>RAM</dt><dd>4 GB</dd>
+            <dt>Disk</dt><dd>150 MB free</dd>
+          </dl>
+        </article>
+        <article class="card reveal">
+          <div class="ficon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 2.4 7.3H22l-6 4.4 2.3 7.3-6.3-4.6L5.7 21 8 13.7l-6-4.4h7.6L12 2z"/></svg></div>
+          <h3>Recommended</h3>
+          <dl>
+            <dt>OS</dt><dd>Windows 11</dd>
+            <dt>Runtime</dt><dd>WebView2 (built in)</dd>
+            <dt>RAM</dt><dd>8 GB</dd>
+            <dt>Display</dt><dd>Any · HiDPI ready</dd>
+          </dl>
+        </article>
+      </div>
+      <div class="callout reveal" style="max-width:760px;margin:24px auto 0">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+        <p>WinNewsWire uses the Microsoft Edge <b>WebView2</b> runtime to render articles. It ships with Windows 11 and recent Windows 10 updates — if it's missing, the installer will prompt you to add it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Install steps -->
+  <section class="section" id="store">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Setup</span>
+        <h2>Installing in three steps</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="num"></div>
+          <div>
+            <h3>Download the package</h3>
+            <p>Grab the latest signed <span class="kbd">.msix</span> installer from the button above, or search for “WinNewsWire” in the Microsoft Store.</p>
+          </div>
+        </div>
+        <div class="step reveal">
+          <div class="num"></div>
+          <div>
+            <h3>Run the installer</h3>
+            <p>Double-click the package and choose <b>Install</b>. Windows verifies the signature and adds WinNewsWire to your Start menu — no admin rights required.</p>
+          </div>
+        </div>
+        <div class="step reveal">
+          <div class="num"></div>
+          <div>
+            <h3>Add your first feed</h3>
+            <p>Launch the app, press <span class="kbd">Ctrl</span> + <span class="kbd">N</span>, and paste any blog or site URL. WinNewsWire finds the feed for you. New here? Read the <a href="help.html">getting-started guide</a>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Build from source -->
+  <section class="section">
+    <div class="container split">
+      <div class="split-copy reveal">
+        <span class="eyebrow">For developers</span>
+        <h2>Prefer to build it yourself?</h2>
+        <p>WinNewsWire is fully open source. Clone the repository and build it with the .NET 8 SDK and Visual Studio 2022 (with the Windows App SDK workload).</p>
+        <ul class="feature-list">
+          <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span><span>WinUI 3 · Windows App SDK 1.8 · .NET 8</span></li>
+          <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span><span>MIT licensed — fork it, ship it, learn from it</span></li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-ghost" href="https://github.com/jcqtech/WinNewsWire" target="_blank" rel="noopener">Open the repository</a>
+        </div>
+      </div>
+      <div class="split-media reveal">
+        <div class="panel">
+          <div class="panel-inner" style="background:var(--surface-3)">
+            <pre class="code" style="margin:0;border:none;background:transparent;padding:0"><span style="color:var(--text-3)"># Clone &amp; build</span>
+git clone https://github.com/jcqtech/WinNewsWire.git
+cd WinNewsWire
+
+<span style="color:var(--text-3)"># Restore &amp; run tests</span>
+dotnet restore WinNewsWire.sln
+dotnet test
+
+<span style="color:var(--text-3)"># Open in Visual Studio 2022</span>
+start WinNewsWire.sln</pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="cta reveal">
+        <h2>Questions before you dive in?</h2>
+        <p>The help guide covers setup, importing feeds, keyboard shortcuts, and troubleshooting.</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-primary btn-lg" href="help.html">Read the help guide</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/wnw.png" alt="WinNewsWire logo" /><b>Win<span>NewsWire</span></b></a>
+        <p>A free, open-source RSS reader for Windows. Inspired by NetNewsWire.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="index.html">Features</a></li>
+          <li><a href="download.html">Download</a></li>
+          <li><a href="help.html">Help &amp; guide</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="help.html#shortcuts">Keyboard shortcuts</a></li>
+          <li><a href="help.html#faq">FAQ</a></li>
+          <li><a href="https://github.com/jcqtech/WinNewsWire" target="_blank" rel="noopener">Source code</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Community</h4>
+        <ul>
+          <li><a href="https://github.com/jcqtech/WinNewsWire/issues" target="_blank" rel="noopener">Report an issue</a></li>
+          <li><a href="https://netnewswire.com" target="_blank" rel="noopener">NetNewsWire (Mac)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2025</span> WinNewsWire. Open source under the MIT License.</span>
+      <span>Not affiliated with NetNewsWire or Ranchero Software.</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

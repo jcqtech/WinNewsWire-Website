@@ -1,0 +1,14 @@
+# OS / editor cruft
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*~
+
+# Node (only used for local tooling, never committed)
+node_modules/
+npm-debug.log*
+
+# Logs
+*.log

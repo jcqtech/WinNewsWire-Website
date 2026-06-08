@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Help &amp; Guide — WinNewsWire</title>
+  <meta name="description" content="Learn how to use WinNewsWire: add feeds, import OPML, master keyboard shortcuts, and troubleshoot the Windows RSS reader." />
+  <meta name="theme-color" content="#0e7d9e" />
+  <link rel="icon" href="assets/favicon.ico" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="assets/wnw.png" alt="WinNewsWire logo" />
+        <b>Win<span>NewsWire</span></b>
+      </a>
+      <nav class="nav" id="primary-nav">
+        <a href="index.html">Home</a>
+        <a href="download.html">Download</a>
+        <a href="help.html">Help</a>
+        <a href="https://github.com/jcqtech/WinNewsWire" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-primary" href="download.html">Get for Windows</a>
+      </nav>
+      <button class="icon-btn theme-toggle" data-theme-toggle aria-label="Toggle dark mode">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" data-nav-toggle aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Page intro -->
+  <section style="padding:56px 0 24px">
+    <div class="container">
+      <span class="eyebrow">Help &amp; guide</span>
+      <h1 style="margin-bottom:10px">Everything you need to get reading</h1>
+      <p class="lede" style="max-width:60ch">From your first feed to power-user keyboard shortcuts — here's how to make the most of WinNewsWire.</p>
+    </div>
+  </section>
+
+  <section style="padding-bottom:72px">
+    <div class="container help-layout">
+      <!-- Side nav -->
+      <aside class="help-nav">
+        <ul>
+          <li><a href="#getting-started">Getting started</a></li>
+          <li><a href="#adding-feeds">Adding feeds</a></li>
+          <li><a href="#organizing">Organizing</a></li>
+          <li><a href="#reading">Reading articles</a></li>
+          <li><a href="#import-export">Import &amp; export</a></li>
+          <li><a href="#sync">Syncing</a></li>
+          <li><a href="#shortcuts">Keyboard shortcuts</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </aside>
+
+      <!-- Content -->
+      <div class="help-content">
+        <!-- Getting started -->
+        <section class="help-section" id="getting-started">
+          <h2><span class="hicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></span>Getting started</h2>
+          <p>WinNewsWire is organized into three panes, just like its Mac inspiration:</p>
+          <ul class="feature-list" style="margin-top:8px">
+            <li><span class="tick">1</span><span><b>Sidebar</b> — your smart feeds (Today, Starred, All Unread), folders, and individual subscriptions.</span></li>
+            <li><span class="tick">2</span><span><b>Timeline</b> — the list of articles for whatever you selected in the sidebar.</span></li>
+            <li><span class="tick">3</span><span><b>Reader</b> — the full article, rendered cleanly without ads or clutter.</span></li>
+          </ul>
+          <div class="callout">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+            <p>New to RSS? Think of it like podcasts, but for reading. You “subscribe” to a site once, and every new article shows up automatically — no need to keep checking back.</p>
+          </div>
+        </section>
+
+        <!-- Adding feeds -->
+        <section class="help-section" id="adding-feeds">
+          <h2><span class="hicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></span>Adding feeds</h2>
+          <p>There are two easy ways to subscribe to a site:</p>
+          <ul class="feature-list" style="margin-top:8px">
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span><span>Press <span class="kbd">Ctrl</span> + <span class="kbd">N</span>, then paste the address of any blog or news site. WinNewsWire automatically discovers the feed — you don't need the exact RSS URL.</span></li>
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span><span>Choose <b>File → New Feed</b> from the menu and pick a folder to add it to.</span></li>
+          </ul>
+          <p>Supported formats include <b>RSS 2.0</b>, <b>RDF/RSS 1.0</b>, <b>Atom 1.0</b>, and <b>JSON Feed</b>. WinNewsWire refreshes your feeds automatically in the background, and you can force a refresh any time with <span class="kbd">Ctrl</span> + <span class="kbd">R</span>.</p>
+        </section>
+
+        <!-- Organizing -->
+        <section class="help-section" id="organizing">
+          <h2><span class="hicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h6l2 2h10v9a2 2 0 0 1-2 2H3z"/></svg></span>Organizing your feeds</h2>
+          <p>Keep things tidy as your subscription list grows:</p>
+          <ul class="feature-list" style="margin-top:8px">
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>Folders</b> — group related feeds (e.g. “Tech”, “Design”). The folder shows a combined unread count.</span></li>
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>Smart feeds</b> — <b>Today</b>, <b>All Unread</b>, and <b>Starred</b> are always available at the top of the sidebar and update automatically.</span></li>
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>Rename or delete</b> — right-click any feed or folder for quick actions.</span></li>
+          </ul>
+        </section>
+
+        <!-- Reading -->
+        <section class="help-section" id="reading">
+          <h2><span class="hicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h7a3 3 0 0 1 3 3v11a2.5 2.5 0 0 0-2.5-2.5H2zM22 5h-7a3 3 0 0 0-3 3v11a2.5 2.5 0 0 1 2.5-2.5H22z"/></svg></span>Reading articles</h2>
+          <p>The fastest way to read is with the keyboard. Press <span class="kbd">Space</span> to scroll the current article — when you reach the bottom, it jumps to the next unread item automatically. Use <span class="kbd">J</span> and <span class="kbd">K</span> (or the arrow keys) to move between articles.</p>
+          <ul class="feature-list" style="margin-top:8px">
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>Star</b> an article with <span class="kbd">L</span> to save it for later in your Starred smart feed.</span></li>
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>Open in browser</b> with <span class="kbd">Enter</span> when you want the full site.</span></li>
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>Search</b> everything instantly with the search box — it covers titles and full article text.</span></li>
+          </ul>
+        </section>
+
+        <!-- Import/export -->
+        <section class="help-section" id="import-export">
+          <h2><span class="hicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg></span>Importing &amp; exporting (OPML)</h2>
+          <p>Moving from another reader? Your subscriptions travel with you using <b>OPML</b>, the standard format every RSS reader understands.</p>
+          <ul class="feature-list" style="margin-top:8px">
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>Import</b> — choose <b>File → Import Subscriptions</b> and select the <span class="kbd">.opml</span> file you exported from your old reader.</span></li>
+            <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>Export</b> — choose <b>File → Export Subscriptions</b> to back up your feeds at any time. Your data is never locked in.</span></li>
+          </ul>
+        </section>
+
+        <!-- Sync -->
+        <section class="help-section" id="sync">
+          <h2><span class="hicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.5 0 4.5 1 6 2.5"/><path d="M21 4v5h-5"/></svg></span>Syncing across devices</h2>
+          <p>By default WinNewsWire keeps everything local — your feeds and read state live on your PC and nowhere else. If you'd like to keep read and starred state in sync across multiple devices, connect a <b>Feedbin</b> account under <b>Settings → Accounts</b>.</p>
+          <div class="callout">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <p>Prefer to stay offline? You never have to sign in. The local account works fully on its own — accounts are entirely optional.</p>
+          </div>
+        </section>
+
+        <!-- Keyboard shortcuts -->
+        <section class="help-section" id="shortcuts">
+          <h2><span class="hicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M7 14h10"/></svg></span>Keyboard shortcuts</h2>
+          <p>WinNewsWire mirrors NetNewsWire's keyboard model so you can fly through your reading.</p>
+
+          <h3 style="margin:24px 0 10px">Navigation</h3>
+          <table class="shortcut-table">
+            <thead><tr><th>Shortcut</th><th>Action</th></tr></thead>
+            <tbody>
+              <tr><td><span class="kbd">J</span> / <span class="kbd">↓</span></td><td>Next article</td></tr>
+              <tr><td><span class="kbd">K</span> / <span class="kbd">↑</span></td><td>Previous article</td></tr>
+              <tr><td><span class="kbd">Space</span></td><td>Scroll article, then go to next unread</td></tr>
+              <tr><td><span class="kbd">N</span></td><td>Next unread article</td></tr>
+              <tr><td><span class="kbd">Enter</span></td><td>Open the current article in your browser</td></tr>
+            </tbody>
+          </table>
+
+          <h3 style="margin:28px 0 10px">Article actions</h3>
+          <table class="shortcut-table">
+            <thead><tr><th>Shortcut</th><th>Action</th></tr></thead>
+            <tbody>
+              <tr><td><span class="kbd">R</span></td><td>Toggle read / unread</td></tr>
+              <tr><td><span class="kbd">L</span> / <span class="kbd">S</span></td><td>Toggle starred</td></tr>
+              <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">M</span></td><td>Mark all as read</td></tr>
+              <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">R</span></td><td>Refresh all feeds</td></tr>
+            </tbody>
+          </table>
+
+          <h3 style="margin:28px 0 10px">App &amp; feeds</h3>
+          <table class="shortcut-table">
+            <thead><tr><th>Shortcut</th><th>Action</th></tr></thead>
+            <tbody>
+              <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">N</span></td><td>Add a new feed</td></tr>
+              <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">F</span></td><td>Focus the search box</td></tr>
+              <tr><td><span class="kbd">Ctrl</span> + <span class="kbd">,</span></td><td>Open preferences</td></tr>
+            </tbody>
+          </table>
+          <p style="margin-top:14px" class="muted">Tip: the full, up-to-date list is always available inside the app under <b>Help → Keyboard Shortcuts</b>.</p>
+        </section>
+
+        <!-- FAQ -->
+        <section class="help-section" id="faq">
+          <h2><span class="hicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></svg></span>Frequently asked questions</h2>
+          <div class="faq">
+            <details open>
+              <summary>Is WinNewsWire really free?<svg class="chev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="faq-body"><p>Yes — completely. WinNewsWire is free and open source under the MIT License. There are no subscriptions, no ads, and no paid tiers.</p></div>
+            </details>
+            <details>
+              <summary>Do I need an account to use it?<svg class="chev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="faq-body"><p>No. The default local account keeps everything on your PC and works fully offline. Sign-in (via Feedbin) is optional and only needed if you want to sync read state across devices.</p></div>
+            </details>
+            <details>
+              <summary>How is this different from NetNewsWire?<svg class="chev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="faq-body"><p>WinNewsWire is an independent, Windows-native reader inspired by NetNewsWire's design and keyboard model. It's built from the ground up with WinUI 3 and .NET, and is not affiliated with NetNewsWire or Ranchero Software.</p></div>
+            </details>
+            <details>
+              <summary>Can I bring my feeds from another reader?<svg class="chev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="faq-body"><p>Absolutely. Export an OPML file from your current reader and import it via <b>File → Import Subscriptions</b>. See the <a href="#import-export">Import &amp; export</a> section above.</p></div>
+            </details>
+            <details>
+              <summary>Where is my data stored?<svg class="chev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="faq-body"><p>Locally, in a SQLite database in your user profile. Nothing is sent to us — WinNewsWire has no servers and collects no analytics.</p></div>
+            </details>
+            <details>
+              <summary>Articles aren't loading. What can I check?<svg class="chev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="faq-body"><p>First, confirm the WebView2 runtime is installed (it ships with Windows 11 and recent Windows 10 updates). Then try <span class="kbd">Ctrl</span> + <span class="kbd">R</span> to refresh. If a single feed fails, check <b>Help → Error Log</b> for details about that feed's URL.</p></div>
+            </details>
+          </div>
+        </section>
+
+        <div class="cta reveal" style="margin-top:40px">
+          <h2>Still stuck?</h2>
+          <p>Open an issue on GitHub and the community will help you out.</p>
+          <div class="hero-actions" style="justify-content:center">
+            <a class="btn btn-primary btn-lg" href="https://github.com/jcqtech/WinNewsWire/issues" target="_blank" rel="noopener">Ask on GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/wnw.png" alt="WinNewsWire logo" /><b>Win<span>NewsWire</span></b></a>
+        <p>A free, open-source RSS reader for Windows. Inspired by NetNewsWire.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="index.html">Features</a></li>
+          <li><a href="download.html">Download</a></li>
+          <li><a href="help.html">Help &amp; guide</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="help.html#shortcuts">Keyboard shortcuts</a></li>
+          <li><a href="help.html#faq">FAQ</a></li>
+          <li><a href="https://github.com/jcqtech/WinNewsWire" target="_blank" rel="noopener">Source code</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Community</h4>
+        <ul>
+          <li><a href="https://github.com/jcqtech/WinNewsWire/issues" target="_blank" rel="noopener">Report an issue</a></li>
+          <li><a href="https://netnewswire.com" target="_blank" rel="noopener">NetNewsWire (Mac)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2025</span> WinNewsWire. Open source under the MIT License.</span>
+      <span>Not affiliated with NetNewsWire or Ranchero Software.</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
