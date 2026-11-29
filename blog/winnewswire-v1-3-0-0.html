@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WinNewsWire v1.3.0.0 &mdash; WinNewsWire</title>
+  <meta name="description" content="The latest version of WinNewsWire is here! After two early builds were released, this is the first version with close to full feature parity, and the first version that I’m comfortable with advertising publicly." />
+  <meta name="generator" content="WinNewsWire Markdown publisher" />
+  <meta name="theme-color" content="#0e7d9e" />
+  <link rel="icon" href="../assets/favicon.ico" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="alternate" type="application/rss+xml" title="WinNewsWire Blog" href="../rss.xml" />
+  <link rel="canonical" href="https://polite-island-01108741e.azurestaticapps.net/blog/winnewswire-v1-3-0-0.html" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../index.html">
+        <img src="../assets/wnw.png" alt="WinNewsWire logo" />
+        <b>Win<span>NewsWire</span></b>
+      </a>
+      <nav class="nav" id="primary-nav">
+        <a href="../index.html">Home</a>
+        <a href="../download.html">Download</a>
+        <a href="../help.html">Help</a>
+        <a href="./" aria-current="location">Blog</a>
+        <a href="https://github.com/jcqtech/WinNewsWire" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-primary" href="../download.html">Get for Windows</a>
+      </nav>
+      <button class="icon-btn theme-toggle" data-theme-toggle aria-label="Toggle dark mode">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" data-nav-toggle aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="container blog-container blog-intro">
+    <article>
+      <header class="post-header">
+        <a href="./">&larr; All posts</a>
+        <h1 id="winnewswire-v1300">WinNewsWire v1.3.0.0</h1>
+        <p class="post-meta"><time datetime="2026-11-29T08:33:56+00:00">November 29, 2026</time> &middot; WinNewsWire</p>
+      </header>
+      <div class="post-content">
+
+<h2 id="jcq-technology-2026-11-29">JCQ Technology 2026-11-29</h2>
+<p>The latest version of WinNewsWire is here! After two early builds were released, this is the first version with close to full feature parity, and the first version that I’m comfortable with advertising publicly.</p>
+<p><img alt="Change graphic to WinNewsWire version 1.3.0.0" loading="lazy" src="/assets/blog/winnewswire-v1-3-0-0/19600a52298b3975-win-news-wire-v1300.png"/></p>
+<p>Two big missing features that were previously missing from WinNewsWire have been ported over from NetNewsWire, modified for Windows-native approach. The first is support for scripting via Packaged COM, mirroring the AppleScript support in NetNewsWire. The second is synchronizing feeds over the cloud over OneDrive, with uses the logged-in user account for OneDrive on the user’s PC.</p>
+<p>Here’s more information about some of the major changes since the last version:</p>
+<ul>
+<li><strong>Richer feed media</strong>: RSS and Atom now parse Media RSS attachments. Podcast metadata, iTunes artwork, and author/Gravatar metadata merge appropriately.</li>
+<li><strong>Article Themes</strong>: Full theme parity with NetNewsWire with eleven different out-of-box choices</li>
+<li><strong>Packaged COM</strong>: Added support for packaged COM, providing parity with NetNewsWire AppleScript support and allowing external apps to interface with WinNewsWire via Windows scripting</li>
+<li><strong>OneDrive Cloud Sync</strong>: Added support for syncing feeds over OneDrive, providing feature parity with the iCloud syncing in NetNewsWire</li>
+<li><strong>Standalone Edge Extension</strong>: A replica of NetNewsWire’s extension for Safari, ported to Microsoft Edge. Allows adding feeds from a website to WinNewsWire with a single click</li>
+<li><strong>Thumbnail Sizes</strong>: None, Small, and Large options in preferences with orientation-aware rendering</li>
+<li><strong>Settings button</strong>: New settings button added on the top right, following design guidelines for Windows Applications (as opposed to bottom left as in NetNewsWire)</li>
+<li><strong>Feed Icons</strong>: New preferences for feed icon visibility with live updates for sidebar, timeline, and reader icons</li>
+<li><strong>Better plain-text articles</strong>: Added paragraphs, line breaks, and clickable addresses.</li>
+<li><strong>Footnotes</strong>: Popovers stay inside the article column, center on their reference when possible, clamp to edges and reposition immediately on layout changes</li>
+<li><strong>Desktop link handling</strong>: Magnet links and supported feed/theme protocol links are sent to the appropriate desktop handler</li>
+<li><strong>Refresh</strong>: Error message for websites that fail to load now offer a Refresh option</li>
+<li><strong>Image pipeline</strong>: Significant overhaul of the entire image pipeline for caching, network resiliency, efficient rendering, and error handling</li>
+<li><strong>Status bar</strong>: Status bar revamped to a single footer instead of the old stacked footer, with theme switching and sidebar count/last-refresh cycling added</li>
+<li><strong>Scrolling</strong>: Wheel/touchpad scrolling inertia off, corrected article scrollbar placement, native WinUI article-list scrolling</li>
+<li><strong>Hidden-toolbar access</strong>: Hiding the toolbar hides menu button by default, which pops in only when mouse is in proximity</li>
+<li><strong>Fixed links</strong>: WinNewsWire links now work using canonical links</li>
+<li><strong>Performance Improvements</strong>: Significantly improved cold-start UI performance, along with several other performance improvements for loading and inputs</li>
+<li><strong>Bugfixes</strong>: Various bugfixes in the timeline, thumbnails, storage, content rendering, navigation, UI, and other areas</li>
+</ul>
+      </div>
+      <aside class="post-subscribe" aria-label="Subscribe to the blog">
+        <h2>Keep up without checking back</h2>
+        <p>Get new posts in WinNewsWire or any other RSS reader.</p>
+        <a class="btn btn-ghost" href="../rss.xml">Subscribe via RSS</a>
+      </aside>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="../index.html"><img src="../assets/wnw.png" alt="WinNewsWire logo" /><b>Win<span>NewsWire</span></b></a>
+        <p>A free, open-source RSS reader for Windows. Inspired by NetNewsWire.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="../index.html">Features</a></li>
+          <li><a href="../download.html">Download</a></li>
+          <li><a href="../help.html">Help &amp; guide</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="../help.html#shortcuts">Keyboard shortcuts</a></li>
+          <li><a href="../help.html#faq">FAQ</a></li>
+          <li><a href="./">Blog</a></li>
+          <li><a href="../rss.xml">RSS feed</a></li>
+          <li><a href="https://github.com/jcqtech/WinNewsWire" target="_blank" rel="noopener">Source code</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Community</h4>
+        <ul>
+          <li><a href="https://github.com/jcqtech/WinNewsWire/issues" target="_blank" rel="noopener">Report an issue</a></li>
+          <li><a href="https://netnewswire.com" target="_blank" rel="noopener">NetNewsWire (Mac)</a></li>
+          <li><a href="../privacy/">Privacy policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; <span id="year">2026</span> WinNewsWire. Open source under the MIT License.</span>
+      <span>Not affiliated with NetNewsWire or Ranchero Software.</span>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -30,11 +30,14 @@
   });
 
   /* ---- Active nav link by current page ---- */
-  var path = location.pathname.split("/").pop() || "index.html";
   document.querySelectorAll(".nav a[href]").forEach(function (a) {
-    var href = a.getAttribute("href");
-    if (href === path || (path === "index.html" && href === "index.html")) {
+    var url = new URL(a.getAttribute("href"), location.href);
+    var path = location.pathname.replace(/index\.html$/, "");
+    var target = url.pathname.replace(/index\.html$/, "");
+    if (url.origin === location.origin && !url.hash &&
+        (target === path || (target.endsWith("/blog/") && path.startsWith(target)))) {
       a.classList.add("active");
+      a.setAttribute("aria-current", target === path ? "page" : "location");
     }
   });
 

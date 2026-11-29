@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>${title} &mdash; WinNewsWire</title>
+  <meta name="description" content="${summary}" />
+  <meta name="generator" content="WinNewsWire Markdown publisher" />
+  <meta name="theme-color" content="#0e7d9e" />
+  <link rel="icon" href="../assets/favicon.ico" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="alternate" type="application/rss+xml" title="WinNewsWire Blog" href="../rss.xml" />
+  <link rel="canonical" href="${url}" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../index.html">
+        <img src="../assets/wnw.png" alt="WinNewsWire logo" />
+        <b>Win<span>NewsWire</span></b>
+      </a>
+      <nav class="nav" id="primary-nav">
+        <a href="../index.html">Home</a>
+        <a href="../download.html">Download</a>
+        <a href="../help.html">Help</a>
+        <a href="./" aria-current="location">Blog</a>
+        <a href="https://github.com/jcqtech/WinNewsWire" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-primary" href="../download.html">Get for Windows</a>
+      </nav>
+      <button class="icon-btn theme-toggle" data-theme-toggle aria-label="Toggle dark mode">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" data-nav-toggle aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="container blog-container blog-intro">
+    <article>
+      <header class="post-header">
+        <a href="./">&larr; All posts</a>
+        <h1${title_anchor}>${title}</h1>
+        <p class="post-meta"><time datetime="${date_iso}">${date_display}</time> &middot; ${author}</p>
+      </header>
+      <div class="post-content">
+${body}
+      </div>
+      <aside class="post-subscribe" aria-label="Subscribe to the blog">
+        <h2>Keep up without checking back</h2>
+        <p>Get new posts in WinNewsWire or any other RSS reader.</p>
+        <a class="btn btn-ghost" href="../rss.xml">Subscribe via RSS</a>
+      </aside>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="../index.html"><img src="../assets/wnw.png" alt="WinNewsWire logo" /><b>Win<span>NewsWire</span></b></a>
+        <p>A free, open-source RSS reader for Windows. Inspired by NetNewsWire.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="../index.html">Features</a></li>
+          <li><a href="../download.html">Download</a></li>
+          <li><a href="../help.html">Help &amp; guide</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="../help.html#shortcuts">Keyboard shortcuts</a></li>
+          <li><a href="../help.html#faq">FAQ</a></li>
+          <li><a href="./">Blog</a></li>
+          <li><a href="../rss.xml">RSS feed</a></li>
+          <li><a href="https://github.com/jcqtech/WinNewsWire" target="_blank" rel="noopener">Source code</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Community</h4>
+        <ul>
+          <li><a href="https://github.com/jcqtech/WinNewsWire/issues" target="_blank" rel="noopener">Report an issue</a></li>
+          <li><a href="https://netnewswire.com" target="_blank" rel="noopener">NetNewsWire (Mac)</a></li>
+          <li><a href="../privacy/">Privacy policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; <span id="year">${year}</span> WinNewsWire. Open source under the MIT License.</span>
+      <span>Not affiliated with NetNewsWire or Ranchero Software.</span>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
