@@ -2,21 +2,21 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
     <title>WinNewsWire Blog</title>
-    <link>https://polite-island-01108741e.azurestaticapps.net/blog/</link>
+    <link>https://polite-island-01108741e.7.azurestaticapps.net/blog/</link>
     <description>News, updates, and reading tips from WinNewsWire, the free, native RSS reader for Windows.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:33:56 GMT</lastBuildDate>
-    <atom:link href="https://polite-island-01108741e.azurestaticapps.net/rss.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 29 Nov 2026 08:41:08 GMT</lastBuildDate>
+    <atom:link href="https://polite-island-01108741e.7.azurestaticapps.net/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>WinNewsWire v1.3.0.0</title>
-      <link>https://polite-island-01108741e.azurestaticapps.net/blog/winnewswire-v1-3-0-0.html</link>
+      <link>https://polite-island-01108741e.7.azurestaticapps.net/blog/winnewswire-v1-3-0-0.html</link>
       <guid isPermaLink="false">urn:winnewswire:blog:winnewswire-v1-3-0-0</guid>
       <pubDate>Sun, 29 Nov 2026 08:33:56 GMT</pubDate>
       <description>The latest version of WinNewsWire is here! After two early builds were released, this is the first version with close to full feature parity, and the first version that I’m comfortable with advertising publicly.</description>
       <content:encoded>
 &lt;h2 id="jcq-technology-2026-11-29"&gt;JCQ Technology 2026-11-29&lt;/h2&gt;
 &lt;p&gt;The latest version of WinNewsWire is here! After two early builds were released, this is the first version with close to full feature parity, and the first version that I’m comfortable with advertising publicly.&lt;/p&gt;
-&lt;p&gt;&lt;img alt="Change graphic to WinNewsWire version 1.3.0.0" loading="lazy" src="https://polite-island-01108741e.azurestaticapps.net/assets/blog/winnewswire-v1-3-0-0/19600a52298b3975-win-news-wire-v1300.png"/&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Change graphic to WinNewsWire version 1.3.0.0" loading="lazy" src="https://polite-island-01108741e.7.azurestaticapps.net/assets/blog/winnewswire-v1-3-0-0/19600a52298b3975-win-news-wire-v1300.png"/&gt;&lt;/p&gt;
 &lt;p&gt;Two big missing features that were previously missing from WinNewsWire have been ported over from NetNewsWire, modified for Windows-native approach. The first is support for scripting via Packaged COM, mirroring the AppleScript support in NetNewsWire. The second is synchronizing feeds over the cloud over OneDrive, with uses the logged-in user account for OneDrive on the user’s PC.&lt;/p&gt;
 &lt;p&gt;Here’s more information about some of the major changes since the last version:&lt;/p&gt;
 &lt;ul&gt;
@@ -43,7 +43,7 @@
     </item>
     <item>
       <title>Welcome to the WinNewsWire blog</title>
-      <link>https://polite-island-01108741e.azurestaticapps.net/blog/welcome.html</link>
+      <link>https://polite-island-01108741e.7.azurestaticapps.net/blog/welcome.html</link>
       <guid isPermaLink="false">urn:winnewswire:blog:welcome</guid>
       <pubDate>Fri, 20 Nov 2026 20:00:00 GMT</pubDate>
       <description>A new home for WinNewsWire news, updates, and reading tips. Follow along in your favorite RSS reader.</description>

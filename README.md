@@ -136,7 +136,7 @@ Updates preserve the RSS GUID and, unless supplied explicitly, the original publ
 
 Preview with the static server described below. The Azure workflow installs the publishing dependencies and runs the complete test suite before deploying; the publisher itself runs the blog/feed and navigation checks, not its own integration tests.
 
-Feed URLs currently use `https://polite-island-01108741e.azurestaticapps.net`, the hostname identified by the deployment workflow. The publisher reads the RSS channel link as the canonical blog URL. If changing hosts, update the channel link, Atom self link, and existing item links in `rss.xml` first; existing canonical links and absolute article/media URLs should also be updated. Azure serves the feed as `application/rss+xml` via `staticwebapp.config.json`.
+Feed URLs currently use `https://polite-island-01108741e.7.azurestaticapps.net`, the production hostname confirmed in Azure's deployment log. The publisher reads the RSS channel link as the canonical blog URL. If changing hosts, update the channel link, Atom self link, and existing item links in `rss.xml` first; existing canonical links and absolute article/media URLs should also be updated. Azure serves the feed as `application/rss+xml` via `staticwebapp.config.json`.
 
 ## Design
 
