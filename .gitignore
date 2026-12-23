@@ -12,6 +12,7 @@ npm-debug.log*
 
 # Python test artifacts
 __pycache__/
+.drafts/
 
 # Logs
 *.log

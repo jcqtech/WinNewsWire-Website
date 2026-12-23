@@ -112,6 +112,8 @@ class BlogTests(unittest.TestCase):
 
     def test_feed_discovery_and_blog_resources_resolve(self):
         for file in ROOT.rglob("*.html"):
+            if ".drafts" in file.relative_to(ROOT).parts:
+                continue
             with self.subTest(page=file.relative_to(ROOT)):
                 page = PageParser(file).root
                 base = "https://example.test/" + file.relative_to(ROOT).as_posix()

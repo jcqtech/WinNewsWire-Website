@@ -17,6 +17,65 @@ Built as a lightweight static site: plain HTML, CSS, and a small amount of vanil
 
 Give the publisher a Markdown file. It generates the article, inserts it into the blog index in date order, updates RSS (including the full article), copies local media, and runs the site checks.
 
+### Word documents: convert and review first
+
+Install the packages once with `py -m pip install -r requirements.txt`, then run:
+
+```powershell
+py scripts\convert_docx.py "C:\posts\Designing an Icon in Microsoft.docx" --open
+```
+
+This extracts embedded pictures, applies Word's rectangular crops and display sizes,
+and creates a draft under `.drafts\<document-slug>\`. Uncropped pictures keep their
+original bytes. Pictures shrink proportionally if the article is narrower than their
+Word display size.
+It opens an isolated copy of the website in your browser, served only on `127.0.0.1`.
+**It does not change the live blog, index, or RSS, commit, push, or deploy.**
+Keep the terminal running while reviewing; press Ctrl+C to stop the server. Use `--serve`
+instead of `--open` to print the local URL without opening a browser, or omit both to
+generate files and print a separate preview-server command. Use `--port 8001` if port 8000 is busy.
+
+In Word, use **Title** for the post title, **Heading 1–5** for nested sections
+(rendered as HTML h2–h6 below the page title), and **References > Insert Caption**
+or the **Caption** paragraph style immediately before or after a picture paragraph.
+Heading 6 also renders as h6, since HTML has no h7. A caption beside an image paragraph
+containing prose is associated with its picture without dropping the prose. An unmatched
+caption remains ordinary text. Standard numbered/bulleted lists, nested lists, tables,
+bold/italic text, image alt text, web/email hyperlinks, and internal bookmark links are
+preserved. Automatic caption numbers use the saved values from Word; update fields and
+save the document before converting. Add hyperlinks with Word's **Insert Link** command; merely typing an address
+without making it a hyperlink does not create one.
+
+The converter uses semantic Word styles rather than matching the printed layout.
+Fonts, page breaks, wrapping of floating pictures, SmartArt, charts, equations,
+and text boxes are not guaranteed to match Word; review conversion warnings and the preview.
+Unsupported embedded image types (such as EMF/WMF) fail with instructions to use PNG/JPEG.
+Use a still raster image if you need to crop an animated or vector picture in Word.
+Linked external image files are not read; embed pictures in the document instead.
+Documents must be `.docx`; save legacy `.doc` files as `.docx` in Word first.
+
+Optional `--title`, `--slug`, `--summary`, and `--author` override the defaults.
+Without a Title paragraph, the filename supplies the title. The filename also supplies
+the default URL slug. Keep the slug unchanged when revising a post. Use `--output`
+to choose another draft folder (inside this repository, it must be under `.drafts`).
+After editing the Word document, repeat the command with `--overwrite` to replace the
+generated draft and preview, including any manual edits to its `post.md`. Your original
+Word file is never modified.
+
+After review, use **Publish Blog.cmd** to select the generated `post.md`, or run:
+
+```powershell
+py scripts\publish_blog.py ".drafts\designing-an-icon-in-microsoft\post.md"
+```
+
+The generated Markdown contains YAML metadata and HTML to retain Word formatting;
+the existing publisher sanitizes it and copies its accompanying `media` files as usual.
+This second step changes the live worktree, but still does not deploy until you commit
+and push. Add `--publish` for the existing automatic commit/push workflow.
+For a previously published slug, use `--update` (or check **Update an existing post**).
+The converter prints the appropriate handoff command. Draft files are ignored by Git;
+retain the Word document or generated Markdown/media for future revisions.
+
 ### Desktop interface (Windows)
 
 Double-click **`Publish Blog.cmd`** in the repository root. No terminal commands or Python file associations are needed.
